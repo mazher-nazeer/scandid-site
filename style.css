@@ -1,6 +1,6 @@
 @font-face{font-family:Inter;src:url(assets/inter.ttf);font-display:swap}
 @font-face{font-family:InterTight;src:url(assets/inter_tight.ttf);font-display:swap}
-:root{--primary:#3B5BFF;--primary-dark:#2A41D6;--on-primary-container:#0A1C72;--container:#DEE3FF;--teal:#46D6E0;
+:root{--primary:#3B5BFF;--primary-dark:#2A41D6;--on-primary-container:#0A1C72;--container:#DEE3FF;--accent:#FFB547;
   --bg:#FFFFFF;--surface:#F5F6FB;--text:#14161F;--muted:#4A4F63;--line:#E3E5EE}
 @media (prefers-color-scheme:dark){:root{--bg:#0E1018;--surface:#171A26;--text:#EEF0F8;--muted:#A9AEC2;--line:#272B3A;--container:#2A41D6}}
 *{box-sizing:border-box}
